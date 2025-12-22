@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- ===== REGISTER (KAYIT OL) EKRANI ANA CONTAINER ===== -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background"
+    android:fillViewport="true">
+
+    <!-- ===== DİKEY ANA YAPI ===== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- ===== SAYFA BAŞLIĞI ===== -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kayıt Ol"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/burgundy"
+            android:layout_marginBottom="20dp" />
+
+        <!-- ===== AD SOYAD GİRİŞ ALANI ===== -->
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Ad Soyad"
+            android:padding="12dp"
+            android:background="@drawable/search_box"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary" />
+
+        <!-- ===== E-POSTA GİRİŞ ALANI ===== -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="E-posta"
+            android:inputType="textEmailAddress"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/search_box"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary" />
+
+        <!-- ===== ŞİFRE GİRİŞ ALANI ===== -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Şifre"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/search_box"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary" />
+
+        <!-- ===== BİRİM / FAKÜLTE / BÖLÜM GİRİŞ ALANI ===== -->
+        <EditText
+            android:id="@+id/etUnit"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Birim (Fakülte/Bölüm)"
+            android:padding="12dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/search_box"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary" />
+
+        <!-- ===== HATA / UYARI MESAJI ===== -->
+        <TextView
+            android:id="@+id/tvError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/burgundy_dark"
+            android:layout_marginTop="12dp"
+            android:visibility="gone" />
+
+        <!-- ===== KAYIT OL BUTONU ===== -->
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Kayıt Ol"
+            android:textColor="@color/text_white"
+            android:textStyle="bold"
+            android:background="@drawable/burgundy_button"
+            android:backgroundTint="@null"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
